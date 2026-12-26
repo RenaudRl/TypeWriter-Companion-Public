@@ -21,7 +21,7 @@
 
 ## 📋 Requirements
 
-- **Typewriter** `0.9.0-beta-177`
+- **Typewriter** `0.9.0-beta-178`
 - Typewriter extensions **Basic**, **Quest**, **Entity** and **RoadNetwork** (declared as dependencies)
 - **Paper** 1.21.x (no Folia support is promised)
 - Optional: the ModelEngine entity support of Typewriter, for companions that use a model
